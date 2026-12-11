@@ -37,7 +37,7 @@ Develop SQL-based analytics to deliver detailed insights into:
  This project is licensed under the [MIT License](LICENSE). You are free to use, modify, and share this project with proper attribution.
 
  ## 🌟About me 
- Hi there! I'm **Lakshmi Bist** . I'm an aspiring Data Engineer. I am building my first portfolio project, i am very excited as i begin this journey.
+ Hi there! I'm **Lakshmi Bist** . I'm an aspiring Data Engineer. This is my first portfolio project, i am very excited as i begin this journey.
  Wish me luck and i hope to contribute much more as i learn.
 
  
